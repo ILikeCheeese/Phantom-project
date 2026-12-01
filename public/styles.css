@@ -1,0 +1,10 @@
+:root{
+    --primary-color: #F17351;
+    --secondary-color: #1D277C;
+    --background-color: #F9F5D7;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: var(--background-color);
+}

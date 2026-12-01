@@ -1,0 +1,23 @@
+{
+  "name": "phantom-project",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "https://github.com/ILikeCheeese/Phantom-project#readme",
+  "bugs": {
+    "url": "https://github.com/ILikeCheeese/Phantom-project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ILikeCheeese/Phantom-project.git"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
